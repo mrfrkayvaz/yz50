@@ -1,0 +1,10 @@
+[project]
+name = "phase-1-week-3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "torch>=2.14.0",
+]
